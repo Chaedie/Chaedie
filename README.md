@@ -1,19 +1,13 @@
-# 👋 Hi, I'm Chaedong Im (Chaedie)
+### Chaedong Im
 
-Software Engineer **@Olive Young**  
-Passionate about **Backend Development**, **Cloud Infrastructure**, and **Open Source**  
+Backend engineer working on commerce fulfillment and inventory at CJ Olive Young.
 
-## ⚡ Tech Stack
-- **Languages**: Java, Kotlin, TypeScript  
-- **Backend**: Spring Boot, JPA, QueryDSL
-- **Frontend**: React, Next.js
-- **Infra / DevOps**: some experience with AWS, Docker, Kubernetes, Terraform, Jenkins, ArgoCD
+Kotlin · Spring · Kafka
 
-## 🌱 Open Source Contributions
-### **Spring Kafka**
-- [GH-3954: Add warning about @PostConstruct timing with NewTopic beans](https://github.com/spring-projects/spring-kafka/pull/4069)
-### **Eslint**
-- [feat: limit namespace import identifier in id-length rule](https://github.com/eslint/eslint/pull/18849)
+**Open source**
 
-## 📫 Contact
-- LinkedIn: [Chaedong Im](https://www.linkedin.com/in/chaedong-im-dev)  
+- [spring-projects/spring-kafka#4069](https://github.com/spring-projects/spring-kafka/pull/4069): Document `@PostConstruct` timing pitfall with `NewTopic` beans
+- [spring-projects/spring-data-redis#3522](https://github.com/spring-projects/spring-data-redis/pull/3522): Close `UnifiedJedis` transaction only if one is active
+- [eslint/eslint#18849](https://github.com/eslint/eslint/pull/18849): Limit namespace import identifier in `id-length` rule
+
+[LinkedIn](https://www.linkedin.com/in/chaedong-im-dev)
